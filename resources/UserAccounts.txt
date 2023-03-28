@@ -1,0 +1,4 @@
+101, user1, Smith, 12, Margaret Keay Rd, LE11 3TU, Loughborough, , admin
+102, user2, Williams, 14, Waterden Rd, E20 3BS, London, 69.75, customer
+103, user3, Taylor, 100, Terminus Rd, BN1 3XP, Brighton, 44.00, customer
+104, user4, Lee, 57, St Andrew's Dr, PA3 2SW, Glasgow, 7.80, customer

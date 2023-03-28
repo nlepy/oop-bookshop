@@ -1,0 +1,6 @@
+# Ignore Eclipse project files
+.classpath
+.project
+
+# Ignore compiled Java class files
+*.class
